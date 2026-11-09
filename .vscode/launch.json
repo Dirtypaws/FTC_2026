@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "ftc.Main",
+            "projectName": "FTC_2026_e47eee34"
+        },
+        {
+            "type": "java",
+            "name": "Run Main",
+            "request": "launch",
+            "mainClass": "ftc.Main",
+            "projectName": "FTC_2026",
+            "console": "integratedTerminal"
+        }
+    ]
+}
