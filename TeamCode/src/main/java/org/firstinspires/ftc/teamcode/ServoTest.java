@@ -21,7 +21,7 @@ public class ServoTest extends LinearOpMode {
         servo = hardwareMap.get(Servo.class, "servo0");
 
         while(opModeIsActive()){
-            position += position;
+            position = position + 0.0027;
             servo.setPosition(position);
             sleep(500);
         }
