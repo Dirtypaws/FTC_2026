@@ -1,11 +1,8 @@
 # FTC\_2026
 
-Nathan R.
-Griffin S.
+Useful Links:
+https://ftc-resources.firstinspires.org/ftc/game/manual
 
-Shridharan K.
-Broden J.
-NOLAN (Wegggggy)
-Carter S
+https://ftc-docs.firstinspires.org/en/latest/programming_resources/shared/control_system_intro/The-FTC-Control-System.html#auto-vs-teleop
 
-Mason Bishop (chocomoco)
+https://ftc-docs.firstinspires.org/en/latest/programming_resources/onbot_java/OnBot-Java-Tutorial.html
