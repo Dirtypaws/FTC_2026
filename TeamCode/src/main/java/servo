@@ -1,0 +1,24 @@
+public class servo extends LinearOpMode {
+    double speed=0.01;
+    double Speed = 0.00;
+    boolean Running= true;
+    Servo servo = hardwareMap.servo.get("servo");
+    //Servo servo=servo(servo.hardwareMap.servo.get("servo"));
+    @Override
+    public void runOpMode() {
+        while (opModeIsActive()) {
+        Speed+=speed;
+        servo.setposition(Speed);
+        if(Speed>=1){
+            Speed=0;}
+        }
+        if (gamepad1.a){
+            running true;}
+            else{
+                running false;
+    }
+
+
+
+
+}
