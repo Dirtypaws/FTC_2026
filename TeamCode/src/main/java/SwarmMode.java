@@ -6,6 +6,7 @@ public class SwarmMode extends Base
 
     @Override
     public void runOpMode() throws InterruptedException {
+        BuzzBot bot = new BuzzBot(hardwareMap);
         updateStatus("Initializing...  ");
         waitForStart();
         updateStatus("Initialization complete!");
