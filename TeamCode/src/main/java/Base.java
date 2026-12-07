@@ -2,13 +2,12 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.hardware.DcMotor;
 
 public abstract class Base extends LinearOpMode {
-     private static final String LEFT_DRIVE= "left_drive";
      private static final String RIGHT_DRIVE= "right_drive";
     private DcMotor _leftDrive = null;
 
     public DcMotor get_leftDrive() {
         if(_leftDrive==null) {
-            _leftDrive = hardwareMap.get(DcMotor.class, LEFT_DRIVE);
+            _leftDrive = hardwareMap.get(DcMotor.class, Hardware.LEFT_DRIVE.asString);
         }
         return _leftDrive;
     }
