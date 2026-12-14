@@ -11,6 +11,7 @@ public enum Hardware {
     CAMERA("Webcam 1"),
     // 12C Bus 0
     IMU("imu");
+    // IMU has a gyroscope speedometer and magnometer
 
     public String asString;
     Hardware(String name){
