@@ -18,7 +18,10 @@ public class BuzzBot {
         _throwingWheel = hardwareMap.get(DcMotor.class, Hardware.THROWING_WHEEL.asString);
         _throwingWheel.setDirection(DcMotorSimple.Direction.FORWARD);
     }
-
+    public void setRightPower(DcMotorSimple.Direction direction,double power){
+        _rightDrive.setDirection(direction);
+        _rightDrive.setPower(power);
+    }
     public void setLeftPower(DcMotorSimple.Direction direction,double power){
         _leftDrive.setDirection(direction);
        _leftDrive.setPower(power);
