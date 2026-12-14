@@ -1,0 +1,23 @@
+import static java.lang.Math.abs;
+
+import com.qualcomm.robotcore.eventloop.opmode.OpMode;
+import com.qualcomm.robotcore.hardware.DcMotorSimple;
+
+public class RemoteTeleOp extends OpMode {
+    private BuzzBot _buzzBot=null;
+
+    @Override
+    public void init() {
+       _buzzBot=new BuzzBot(hardwareMap);
+    }
+
+    @Override
+    public void loop() {
+        if (gamepad1.left_stick_y>0.0){
+            _buzzBot.setLeftPower(DcMotorSimple.Direction.REVERSE, gamepad1.left_stick_y);
+        }
+        else{
+            _buzzBot.setLeftPower(DcMotorSimple.Direction.FORWARD, abs(gamepad1.left_stick_y));
+        }
+    }
+}

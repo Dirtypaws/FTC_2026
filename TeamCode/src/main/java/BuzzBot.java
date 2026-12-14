@@ -8,28 +8,32 @@ public class BuzzBot {
     private double _cannonPower=0.0;
 
     private boolean _isFiring = false;
-    private DcMotor _leftdrive = null;
-    private DcMotor _rightdrive = null;
+    private DcMotor _leftDrive = null;
+    private DcMotor _rightDrive = null;
     private DcMotor _throwingWheel= null;
 
     BuzzBot(HardwareMap hardwareMap) {
-        _leftdrive = hardwareMap.get(DcMotor.class, Hardware.LEFT_DRIVE.asString);
-        _rightdrive = hardwareMap.get(DcMotor.class, Hardware.RIGHT_DRIVE.asString);
+        _leftDrive = hardwareMap.get(DcMotor.class, Hardware.LEFT_DRIVE.asString);
+        _rightDrive = hardwareMap.get(DcMotor.class, Hardware.RIGHT_DRIVE.asString);
         _throwingWheel = hardwareMap.get(DcMotor.class, Hardware.THROWING_WHEEL.asString);
         _throwingWheel.setDirection(DcMotorSimple.Direction.FORWARD);
     }
 
+    public void setLeftPower(DcMotorSimple.Direction direction,double power){
+        _leftDrive.setDirection(direction);
+       _leftDrive.setPower(power);
+    }
     public final void moveBot(DcMotorSimple.Direction direction, double power, long time) throws InterruptedException {
-        _leftdrive.setDirection(direction);
-        _rightdrive.setDirection(direction);
+        _leftDrive.setDirection(direction);
+        _rightDrive.setDirection(direction);
 
-        _leftdrive.setPower(power);
-        _rightdrive.setPower(power);
+        _leftDrive.setPower(power);
+        _rightDrive.setPower(power);
 
         Thread.sleep(time);
 
-        _leftdrive.setPower(0);
-        _rightdrive.setPower(0);
+        _leftDrive.setPower(0);
+        _rightDrive.setPower(0);
     }
     public final void setCannonPower(double increment){
       double power=_cannonPower+increment;
