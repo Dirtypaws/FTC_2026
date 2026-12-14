@@ -1,6 +1,6 @@
 public enum Hardware {
     // Motors
-    COLLECTER("intake"),
+    COLLECTOR("intake"),
     THROWING_WHEEL("shooter"),
     LEFT_DRIVE("left_drive"),
     RIGHT_DRIVE("right_drive"),
