@@ -10,8 +10,13 @@ public abstract class Drivetrain extends LinearOpMode {
     public DcMotor motorRight;
 
     public void mapMotors() {
+<<<<<<< Updated upstream
         motorLeft = hardwareMap.get(DcMotor.class, "LeftDrive");
         motorRight = hardwareMap.get(DcMotor.class, "RightDrive");
+=======
+        motorLeft = hardwareMap.get(DcMotor.class, "leftDrive");
+        motorRight = hardwareMap.get(DcMotor.class, "rightDrive");
+>>>>>>> Stashed changes
 
     }
     public void updateStatus(String value){
