@@ -13,11 +13,7 @@ public class RemoteTeleOp extends OpMode {
 
     @Override
     public void loop() {
-        if (gamepad1.left_stick_y>0.0){
-            _buzzBot.setLeftPower(DcMotorSimple.Direction.REVERSE, gamepad1.left_stick_y);
-        }
-        else{
-            _buzzBot.setLeftPower(DcMotorSimple.Direction.FORWARD, abs(gamepad1.left_stick_y));
-        }
+        _buzzBot.setLeftPower(gamepad1.left_stick_y > 0.0? DcMotorSimple.Direction.REVERSE : DcMotorSimple.Direction.FORWARD, abs(gamepad1.left_stick_y));
+        _buzzBot.setRightPower(gamepad1.right_stick_y > 0.0? DcMotorSimple.Direction.REVERSE : DcMotorSimple.Direction.FORWARD, abs(gamepad1.right_stick_y));
     }
 }
