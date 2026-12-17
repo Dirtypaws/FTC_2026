@@ -1,3 +1,5 @@
+package org.firstinspires.ftc.teamcode;
+
 import static androidx.core.math.MathUtils.clamp;
 import static java.lang.Thread.sleep;
 
@@ -24,7 +26,7 @@ public class BuzzBot {
     }
     public void setLeftPower(DcMotorSimple.Direction direction,double power){
         _leftDrive.setDirection(direction);
-       _leftDrive.setPower(power);
+        _leftDrive.setPower(power);
     }
     public final void moveBot(DcMotorSimple.Direction direction, double power, long time) throws InterruptedException {
         _leftDrive.setDirection(direction);
@@ -39,8 +41,8 @@ public class BuzzBot {
         _rightDrive.setPower(0);
     }
     public final void setCannonPower(double increment){
-      double power=_cannonPower+increment;
-      _cannonPower=clamp(power,0.0,1.0);
+        double power=_cannonPower+increment;
+        _cannonPower=clamp(power,0.0,1.0);
     }
     public final void fire() {
         _throwingWheel.setPower(_isFiring ? 0.0 : _cannonPower);

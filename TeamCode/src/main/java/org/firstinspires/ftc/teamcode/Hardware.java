@@ -1,3 +1,5 @@
+package org.firstinspires.ftc.teamcode;
+
 public enum Hardware {
     // Motors
     COLLECTER("intake"),
